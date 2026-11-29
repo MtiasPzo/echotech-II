@@ -1,0 +1,77 @@
+<mxfile host="drawio" version="24.7.5">
+  <diagram id="d1" name="Arquitectura">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="1200" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="Usuario (administrador o empleado)" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;shape=umlActor;verticalLabelPosition=middle;labelPosition=right;align=left;verticalAlign=middle;spacingLeft=6;html=1;outlineConnect=0;fillColor=#FFFFFF;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="425" y="0" width="30" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="&lt;b&gt;Capa de presentación&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=12;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="110" width="840" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="&lt;b&gt;interfaz.py y pantallas/&lt;/b&gt;&lt;br&gt;Aplicacion, MarcoLogin, MarcoPrincipal y VentanaCambiarContrasena&lt;br&gt;Pestañas CRUD, Informes, Clima y Divisas" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="800" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="&lt;b&gt;Capa de lógica de negocio (modelo)&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=12;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="250" width="840" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="&lt;b&gt;clases/modelo.py&lt;/b&gt;&lt;br&gt;Empleado, Administrador, Departamento, Proyecto,&lt;br&gt;RegistroTiempo, Informe, Usuario&lt;br&gt;&lt;i&gt;Reglas del negocio, encapsulamiento y relaciones&lt;/i&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="460" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="&lt;b&gt;clases/validaciones.py&lt;/b&gt;&lt;br&gt;&lt;i&gt;Formato y rango de cada dato&lt;/i&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="530" y="280" width="300" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="&lt;b&gt;clases/excepciones.py&lt;/b&gt;&lt;br&gt;&lt;i&gt;ErrorEcoTech y sus subclases&lt;/i&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="530" y="336" width="300" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="&lt;b&gt;Capa de acceso a datos&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=12;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="430" width="840" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="&lt;b&gt;base_de_datos/conexion.py&lt;/b&gt;&lt;br&gt;Conexion (Singleton), Transaccion, ActiveRecord&lt;br&gt;&lt;i&gt;Abre la conexión, adapta el SQL, commit / rollback, traduce errores&lt;/i&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="460" width="560" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="&lt;b&gt;config.json&lt;/b&gt;&lt;br&gt;Sección oracle con host, puerto,&lt;br&gt;usuario, contraseña y servicio" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="630" y="460" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="&lt;b&gt;Conector de base de datos&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=12;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="580" width="840" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="&lt;b&gt;python-oracledb&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="330" y="605" width="220" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="&lt;b&gt;Oracle Database&lt;/b&gt;&lt;br&gt;Servicio habitual: XEPDB1" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#FFFFFF;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="340" y="700" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c3" target="c5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="112" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c19" value="usa objetos" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=8;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c5" target="c7">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c20" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=open;dashed=1;endSize=8;exitX=1;exitY=0.27;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="c7" target="c8">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c21" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=open;dashed=1;endSize=8;exitX=1;exitY=0.83;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="c7" target="c9">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c22" value="guardar / buscar" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.4;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c7" target="c11">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c23" value="lee" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=open;dashed=1;endSize=8;;;exitDx=0;exitDy=0;;;entryDx=0;entryDy=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c11" target="c12">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c25" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=8;;;exitDx=0;exitDy=0;;;entryDx=0;entryDy=0;exitX=0.714286;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="c11" target="c15">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c27" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c15" target="c17">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

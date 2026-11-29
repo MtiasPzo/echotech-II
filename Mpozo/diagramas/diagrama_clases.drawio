@@ -1,0 +1,257 @@
+<mxfile host="drawio" version="24.7.5">
+  <diagram id="d1" name="Diagrama de clases">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="1200" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" value="Departamento" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="349" height="286.0" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="- __id_departamento: int | None&lt;br&gt;- __nombre: str&lt;br&gt;- __activo: bool&lt;br&gt;- __empleados: list[Empleado]&lt;br&gt;- __gerente: Empleado | None" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c3">
+          <mxGeometry x="0" y="26" width="349" height="82.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c3">
+          <mxGeometry x="0" y="108.5" width="349" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="+ __init__(id_departamento, nombre, activo=True)&lt;br&gt;+ obtener_*() / activar() / desactivar()&lt;br&gt;+ actualizar_nombre(nuevo_nombre): bool&lt;br&gt;+ agregar_empleado(empleado): bool&lt;br&gt;+ remover_empleado(empleado): bool&lt;br&gt;+ asignar_gerente(nuevo_gerente): bool&lt;br&gt;+ quitar_gerente(): None&lt;br&gt;+ listar_empleados(): list[Empleado]&lt;br&gt;+ buscar_empleado(id_empleado): Empleado | None&lt;br&gt;+ guardar() / actualizar() / eliminar(): None&lt;br&gt;&lt;u&gt;+ buscar_por_id(id) / buscar_todos()&lt;/u&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c3">
+          <mxGeometry x="0" y="116.5" width="349" height="169.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="Empleado" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="519" y="20" width="380" height="474.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="- __id_empleado: int | None&lt;br&gt;- __nombre: str&lt;br&gt;- __direccion: str&lt;br&gt;- __telefono: str&lt;br&gt;- __correo_electronico: str&lt;br&gt;- __fecha_inicio: date&lt;br&gt;- __salario: Decimal&lt;br&gt;- __activo: bool&lt;br&gt;- __departamento: Departamento | None&lt;br&gt;- __proyectos: list[Proyecto]&lt;br&gt;- __registros: list[RegistroTiempo]&lt;br&gt;- __usuario: Usuario | None" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c7">
+          <mxGeometry x="0" y="26" width="380" height="184.0" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c7">
+          <mxGeometry x="0" y="210.0" width="380" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="+ __init__(id_empleado, nombre, direccion, telefono,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;correo_electronico, fecha_inicio, salario,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;activo=True, validar_nombre=True)&lt;br&gt;+ obtener_*() / modificar_*() / activar() / desactivar()&lt;br&gt;+ actualizar_datos(direccion, telefono, correo): bool&lt;br&gt;+ consultar_proyectos(): list[Proyecto]&lt;br&gt;+ registrar_tiempo(id_registro, proyecto, fecha, horas,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;descripcion): RegistroTiempo&lt;br&gt;+ quitar_departamento(): None&lt;br&gt;+ cargar_proyectos(): list[Proyecto]&lt;br&gt;# _valores_empleado(): tuple&lt;br&gt;# _insertar_empleado(transaccion): None&lt;br&gt;# _actualizar_empleado(transaccion): None&lt;br&gt;+ guardar() / actualizar() / eliminar(): None&lt;br&gt;&lt;u&gt;+ buscar_por_id(id) / buscar_todos()&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ buscar_por_nombre(texto) / buscar_activos()&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ buscar_sin_usuario() / buscar_por_departamento(id)&lt;/u&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c7">
+          <mxGeometry x="0" y="218.0" width="380" height="256.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Usuario" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1049" y="20" width="423" height="271.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="- __id_usuario: int | None&lt;br&gt;- __nombre_usuario: str&lt;br&gt;- __contrasena_hash: str&lt;br&gt;- __empleado: Empleado" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c11">
+          <mxGeometry x="0" y="26" width="423" height="68.0" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c11">
+          <mxGeometry x="0" y="94.0" width="423" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="+ __init__(id_usuario, nombre_usuario, contrasena_hash, empleado)&lt;br&gt;+ autenticar(contrasena): bool&lt;br&gt;+ cambiar_contrasena(actual, nueva): bool&lt;br&gt;+ restablecer_contrasena(nueva): None&lt;br&gt;+ es_administrador(): bool&lt;br&gt;+ obtener_rol(): str&lt;br&gt;&lt;u&gt;+ generar_hash(contrasena): str&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ verificar_hash(contrasena, hash_guardado): bool&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ iniciar_sesion(nombre_usuario, contrasena): Usuario&lt;/u&gt;&lt;br&gt;+ guardar() / actualizar() / eliminar(): None&lt;br&gt;&lt;u&gt;+ buscar_por_id(id) / buscar_todos()&lt;/u&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c11">
+          <mxGeometry x="0" y="102.0" width="423" height="169.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="Proyecto" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="20" y="416.0" width="349" height="329.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="- __id_proyecto: int | None&lt;br&gt;- __nombre: str&lt;br&gt;- __descripcion: str&lt;br&gt;- __fecha_inicio: date&lt;br&gt;- __estado: str&lt;br&gt;- __empleados: list[Empleado]" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c15">
+          <mxGeometry x="0" y="26" width="349" height="97.0" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c15">
+          <mxGeometry x="0" y="123.0" width="349" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="+ __init__(id_proyecto, nombre, descripcion,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;fecha_inicio, estado=&quot;activo&quot;)&lt;br&gt;+ obtener_*() / modificar_fecha_inicio(fecha)&lt;br&gt;+ actualizar_datos(nombre, descripcion, estado): bool&lt;br&gt;+ agregar_empleado(empleado): bool&lt;br&gt;+ remover_empleado(empleado): bool&lt;br&gt;+ listar_empleados(): list[Empleado]&lt;br&gt;+ esta_activo(): bool&lt;br&gt;+ guardar_asignacion(empleado): None&lt;br&gt;+ eliminar_asignacion(empleado): None&lt;br&gt;+ guardar() / actualizar() / eliminar(): None&lt;br&gt;&lt;u&gt;+ buscar_por_id(id) / buscar_todos()&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ buscar_por_empleado(id_empleado)&lt;/u&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c15">
+          <mxGeometry x="0" y="131.0" width="349" height="198.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="Administrador" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="669" y="590.0" width="436" height="355.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="- __area_administracion: str&lt;br&gt;- __permisos: list[str]&lt;br&gt;- __empleados: list[Empleado]" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c19">
+          <mxGeometry x="0" y="26" width="436" height="53.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c19">
+          <mxGeometry x="0" y="79.5" width="436" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="+ __init__(..., area_administracion, permisos,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;activo=True, validar_nombre=True)&lt;br&gt;+ obtener_area() / modificar_area(area)&lt;br&gt;+ obtener_permisos() / modificar_permisos(permisos)&lt;br&gt;+ tiene_permiso(permiso): bool&lt;br&gt;+ registrar_empleado(id_empleado, nombre, direccion,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;telefono, correo, fecha_inicio, salario): Empleado&lt;br&gt;+ crear_departamento(id_departamento, nombre): Departamento&lt;br&gt;+ desactivar_departamento(departamento): bool&lt;br&gt;+ asignar_departamento(empleado, departamento): bool&lt;br&gt;+ asignar_gerente(empleado, departamento): bool&lt;br&gt;+ crear_proyecto(id_proyecto, nombre, descripcion,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;fecha_inicio): Proyecto&lt;br&gt;+ asignar_empleado_proyecto(empleado, proyecto): bool&lt;br&gt;+ desasignar_empleado_proyecto(empleado, proyecto): bool&lt;br&gt;+ generar_informe(id_informe, tipo, formato, desde, hasta,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;registros=None): Informe | None&lt;br&gt;+ guardar() / actualizar(): None&lt;br&gt;&lt;u&gt;+ buscar_por_id(id) / buscar_todos()&lt;/u&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c19">
+          <mxGeometry x="0" y="87.5" width="436" height="272" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="Informe" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="590.0" width="349" height="315.0" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="- __id_informe: int | None&lt;br&gt;- __tipo: str&lt;br&gt;- __fecha_generacion: datetime&lt;br&gt;- __formato: str&lt;br&gt;- __periodo_inicio: date&lt;br&gt;- __periodo_fin: date&lt;br&gt;- __administrador: Administrador&lt;br&gt;- __datos: dict&lt;br&gt;- __registros: list[RegistroTiempo]" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c23">
+          <mxGeometry x="0" y="26" width="349" height="140.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c23">
+          <mxGeometry x="0" y="166.5" width="349" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="+ __init__(id_informe, tipo, formato, periodo_inicio,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;periodo_fin, administrador, fecha_generacion=None)&lt;br&gt;+ obtener_*()&lt;br&gt;+ recopilar_datos(registros): dict&lt;br&gt;+ generar(registros): bool&lt;br&gt;+ exportar(ruta): Path&lt;br&gt;+ cargar_registros(): list[tuple]&lt;br&gt;+ guardar() / actualizar() / eliminar(): None&lt;br&gt;&lt;u&gt;+ buscar_por_id(id) / buscar_todos()&lt;/u&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c23">
+          <mxGeometry x="0" y="174.5" width="349" height="140.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="RegistroTiempo" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="20" y="855.5" width="393" height="378.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="- __id_registro: int | None&lt;br&gt;- __fecha: date&lt;br&gt;- __cantidad_horas: Decimal&lt;br&gt;- __descripcion_tarea: str&lt;br&gt;- __creado_en: datetime&lt;br&gt;- __modificado_en: datetime&lt;br&gt;- __empleado: Empleado&lt;br&gt;- __proyecto: Proyecto" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c27">
+          <mxGeometry x="0" y="26" width="393" height="126.0" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c27">
+          <mxGeometry x="0" y="152.0" width="393" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="+ __init__(id_registro, fecha, cantidad_horas,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;descripcion_tarea, empleado, proyecto,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;creado_en=None, modificado_en=None)&lt;br&gt;+ obtener_*()&lt;br&gt;+ modificar_empleado(empleado) / modificar_proyecto(proyecto)&lt;br&gt;+ validar_horas(horas): bool&lt;br&gt;+ actualizar_registro(fecha, horas, descripcion): bool&lt;br&gt;+ obtener_resumen(): str&lt;br&gt;- __validar_reglas(): None&lt;br&gt;+ guardar() / actualizar() / eliminar(): None&lt;br&gt;&lt;u&gt;+ buscar_por_id(id) / buscar_todos()&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ buscar_por_empleado(id) / buscar_por_periodo(desde, hasta)&lt;/u&gt;" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontSize=11;spacingTop=2;" vertex="1" parent="c27">
+          <mxGeometry x="0" y="160.0" width="393" height="218.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=none;exitX=1;exitY=0.1748;exitDx=0;exitDy=0;entryX=0;;entryDx=0;entryDy=0;entryY=0.105378292939937;" edge="1" parent="1" source="c3" target="c7">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c32" value="0..1" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c31">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c33" value="agrupa" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c31">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c34" value="0..*" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c31">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c35" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;endSize=10;exitX=1;exitY=0.4545;exitDx=0;exitDy=0;entryX=0;;entryDx=0;entryDy=0;entryY=0.273964172813488;" edge="1" parent="1" source="c3" target="c7">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c36" value="0..1" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c35">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c37" value="gerente" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c35">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c38" value="0..1" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c35">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c39" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=none;exitX=1;exitY=0.1821;exitDx=0;exitDy=0;entryX=0;;entryDx=0;entryDy=0;entryY=0.716514225500527;" edge="1" parent="1" source="c15" target="c7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="439" y="476.0" />
+              <mxPoint x="439" y="360.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c40" value="0..*" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c39">
+          <mxGeometry x="-0.85" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c41" value="participa" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c39">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="-36" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c42" value="0..*" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c39">
+          <mxGeometry x="0.85" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c43" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;endSize=10;exitX=0;exitY=0.1842;exitDx=0;exitDy=0;entryX=1;;entryDx=0;entryDy=0;entryY=0.105378292939937;" edge="1" parent="1" source="c11" target="c7">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c44" value="0..1" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c43">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c45" value="cuenta de" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c43">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c46" value="1" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c43">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c47" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;endSize=14;exitX=0.2752;exitY=0;exitDx=0;exitDy=0;entryX=0.7105;;entryDx=0;entryDy=0;entryY=1;" edge="1" parent="1" source="c19" target="c7">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c48" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;endSize=10;exitX=0.4358;exitY=0;exitDx=0;exitDy=0;entryX=0.8947;;entryDx=0;entryDy=0;entryY=1;dashed=1;" edge="1" parent="1" source="c19" target="c7">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c50" value="registra" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c48">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="36" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c52" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;endSize=10;exitX=0;exitY=0.1905;exitDx=0;exitDy=0;entryX=1;;entryDx=0;entryDy=0;entryY=0.1688;" edge="1" parent="1" source="c23" target="c19">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c53" value="0..*" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c52">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c54" value="generado por" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c52">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c55" value="1" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c52">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c56" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;endSize=10;exitX=0.3053;exitY=0;exitDx=0;exitDy=0;entryX=0.3438;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="c27" target="c15">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c57" value="0..*" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c56">
+          <mxGeometry x="-0.7" relative="1" as="geometry">
+            <mxPoint x="16" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c58" value="1" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c56">
+          <mxGeometry x="0.7" relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c59" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;endSize=10;exitX=1;exitY=0.1587;exitDx=0;exitDy=0;entryX=0.1842;;entryDx=0;entryDy=0;entryY=1;" edge="1" parent="1" source="c27" target="c7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="589" y="915.57" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c60" value="0..*" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c59">
+          <mxGeometry x="-0.92" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c61" value="registra" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c59">
+          <mxGeometry x="0.1" relative="1" as="geometry">
+            <mxPoint x="30" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c62" value="1" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c59">
+          <mxGeometry x="0.93" relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c63" value="" style="fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=none;exitX=0.2865;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.873;entryDx=0;entryDy=0;" edge="1" parent="1" source="c23" target="c27">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1355" y="1185.93" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c64" value="0..*" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c63">
+          <mxGeometry x="-0.95" relative="1" as="geometry">
+            <mxPoint x="16" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c65" value="incluye" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c63">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c66" value="0..*" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="c63">
+          <mxGeometry x="0.95" relative="1" as="geometry">
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

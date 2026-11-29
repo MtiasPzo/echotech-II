@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Datos de conexión locales (cada integrante tiene los suyos)
+config.json
+
+# Archivos generados al usar el programa
+errores.log
+informes/
+*.csv
+*.txt
+!requirements.txt
